@@ -72,7 +72,7 @@ The **Strategic Workforce Planning (SWP)** market is estimated at **$8.2B–$12.
 
 ## Open-Source GitHub Projects 🌟
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Apache Superset Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | **[Apache Superset](https://github.com/apache/superset)** (58k+ ⭐) | Enterprise open-source business intelligence platform used by People Analytics teams to build interactive headcount, attrition, diversity, and span-of-control dashboards. |
 | [![Airbyte Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers) | **[Airbyte](https://github.com/airbytehq/airbyte)** (18k+ ⭐) | Open-source ELT data integration platform with connectors to sync HRIS, ATS, payroll, and ERP accounting data into a central workforce planning warehouse. |
@@ -97,7 +97,7 @@ The **Strategic Workforce Planning (SWP)** market is estimated at **$8.2B–$12.
 
 ### Additional Strong Open-Source Options ➕
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Pyomo Stars](https://img.shields.io/github/stars/Pyomo/pyomo?style=social&color=white)](https://github.com/Pyomo/pyomo/stargazers) | **[Pyomo](https://github.com/Pyomo/pyomo)** (3k+ ⭐) | Python mathematical optimization modeling applied to multi-year workforce capacity and training/reskilling investment planning. |
 | [![LightGBM Stars](https://img.shields.io/github/stars/microsoft/LightGBM?style=social&color=white)](https://github.com/microsoft/LightGBM/stargazers) | **[LightGBM](https://github.com/microsoft/LightGBM)** (18k+ ⭐) | Gradient-boosted machine learning models predicting employee attrition drivers and recruiting funnel conversion timelines. |
@@ -122,7 +122,7 @@ Star the repo if you find it useful! ⭐
 
 ## Disclaimer ⚠️
 
-This list is curated for informational purposes only. Inclusion does not imply endorsement. Pricing, features, and free-tier details are based on publicly available information as of December 2026 and may change. Always verify with vendors before making purchasing decisions. Open-source project star counts are approximate and update dynamically.
+This list is curated for informational purposes only. Inclusion does not imply endorsement. Pricing, features, and free-tier details are based on publicly available information as of December 2026 and may change. Always verify with vendors before making purchasing decisions. Open-source project Stars_Counts are approximate and update dynamically.
 
 ---
 
